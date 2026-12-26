@@ -1,0 +1,4 @@
+chotu-tts==0.3.2
+numpy>=1.26
+onnxruntime>=1.18
+requests>=2.28
